@@ -1,0 +1,177 @@
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <ul>
+            <li><a href="#events">Events</a></li>
+            <li><a href="#contacts">Contact Us</a></li>
+            <li><a href="help.html" target="_blank">Help</a></li>
+        </ul>
+    </nav>
+
+    <!-- Welcome Banner -->
+    <div id="welcomeBanner" style="background-color:blue; padding:10px;">
+        <span style="color:red;">Special Offers</span>
+    </div>
+
+    <!-- Event Gallery -->
+    <section id="events">
+        <h2>Community Events Gallery</h2>
+
+        <table border="1">
+            <caption>Community Events Gallery</caption>
+
+            <tr>
+                <td>
+                    <img src="event1.jpg" alt="Tree Plantation Drive" width="200">
+                    <p>Tree Plantation Drive</p>
+                </td>
+
+                <td>
+                    <img src="event2.jpg" alt="Blood Donation Camp" width="200">
+                    <p>Blood Donation Camp</p>
+                </td>
+
+                <td>
+                    <img src="event3.jpg" alt="Sports Meet" width="200">
+                    <p>Annual Sports Meet</p>
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    <img src="event4.jpg" alt="Cultural Festival" width="200">
+                    <p>Cultural Festival</p>
+                </td>
+
+                <td>
+                    <img src="event5.jpg" alt="Cleanliness Drive" width="200">
+                    <p>Cleanliness Drive</p>
+                </td>
+
+                <td>
+                    <img src="event6.jpg" alt="Food Distribution Program" width="200">
+                    <p>Food Distribution Program</p>
+                </td>
+            </tr>
+        </table>
+    </section>
+
+    <hr>
+
+    <!-- Registration Form -->
+    <section>
+        <h2>Event Registration Form</h2>
+
+        <form action="submit">
+
+            <label>Name:</label>
+            <input type="text" name="name" placeholder="Ex: Anushka">
+
+            <br><br>
+
+            <label>Email:</label>
+            <input type="email" name="email"
+                placeholder="Ex: anu@gmail.com" required>
+
+            <br><br>
+
+            <label>Phone Number:</label>
+            <input type="text" name="phone">
+
+            <br><br>
+
+            <label>Date:</label>
+            <input type="date" autofocus>
+
+            <br><br>
+
+            <label>About You:</label><br>
+            <textarea id="about"></textarea>
+
+            <br><br>
+
+            <label>Select Event:</label>
+            <select id="eventType">
+                <option value="">--Select--</option>
+                <option value="Webathon">Webathon</option>
+                <option value="Hackathon">Hackathon</option>
+                <option value="Workshop">Workshop</option>
+            </select>
+
+            <br><br>
+
+            <button type="button" onclick="savePreference()">
+                Save Preference
+            </button>
+
+            <button type="button" onclick="clearPreferences()">
+                Clear Preference
+            </button>
+
+            <br><br>
+
+            <input type="submit" value="Submit">
+
+        </form>
+    </section>
+
+    <hr>
+
+    <!-- Feedback Form -->
+    <section>
+        <h2>Event Feedback Form</h2>
+
+        <label>Phone Number:</label>
+        <input type="text" id="phone"
+            onblur="validatePhone()">
+
+        <br><br>
+
+        <label>Select Event:</label>
+        <select id="event" onchange="showFee()">
+            <option value="">--Select--</option>
+            <option value="Workshop">Workshop</option>
+            <option value="Seminar">Seminar</option>
+            <option value="Hackathon">Hackathon</option>
+        </select>
+
+        <p id="fee"></p>
+
+        <img src="event.jpg"
+            alt="Event Image"
+            width="200"
+            ondblclick="enlargeImage(this)">
+
+        <p>Double-click the image to enlarge it.</p>
+
+        <label>Feedback:</label><br>
+
+        <textarea id="feedback"
+            rows="5"
+            cols="40"
+            onkeyup="countCharacters()"></textarea>
+
+        <p id="count">Characters: 0</p>
+
+        <button onclick="confirmSubmission()">
+            Submit Feedback
+        </button>
+    </section>
+
+    <hr>
+
+    <!-- Video Section -->
+    <section>
+        <h2>Event Video</h2>
+
+        <video width="400"
+            controls
+            oncanplay="alert('Video is ready to play')">
+
+            <source src="movie.mp4" type="video/mp4">
+
+        </video>
+    </section>
+
+</body>
