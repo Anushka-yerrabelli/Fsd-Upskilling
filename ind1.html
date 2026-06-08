@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <textarea id="textInput" placeholder="Type here..."></textarea>
+
+<p>Word Count: <span id="count">0</span></p>
+</body>
+<script>
+const textInput = document.getElementById("textInput");
+const count = document.getElementById("count");
+
+textInput.addEventListener("input", () => {
+    const text = textInput.value.trim();
+
+    const words = text === ""
+        ? 0
+        : text.split(/\s+/).length;
+
+        count.textContent = words;
+});
+</script>
+</html>
